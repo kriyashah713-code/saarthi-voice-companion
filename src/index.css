@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --saarthi-bg: #faf8f5;
+    --saarthi-surface: #ffffff;
+    --saarthi-surface-muted: #f3efe8;
+    --saarthi-border: #e2ddd3;
+    --saarthi-text: #161b22;
+    --saarthi-text-muted: #4b5563;
+    --saarthi-accent: #0f6cbd;
+    --saarthi-accent-soft: #eaf3fc;
+    --saarthi-teal: #0e7490;
+    --saarthi-danger: #b91c1c;
+    --saarthi-danger-soft: #fef2f2;
+  }
+
+  html {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--saarthi-bg);
+    color: var(--saarthi-text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+html.high-contrast {
+  --saarthi-bg: #ffffff;
+  --saarthi-surface: #ffffff;
+  --saarthi-surface-muted: #f1f5f9;
+  --saarthi-border: #1e293b;
+  --saarthi-text: #000000;
+  --saarthi-text-muted: #1e293b;
+  --saarthi-accent: #0047ab;
+}
+
+html.text-extra-large {
+  font-size: 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

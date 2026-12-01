@@ -1,0 +1,6 @@
+{
+  "name": "SAARTHI — Voice Companion for Seniors",
+  "description": "One Voice → Everything They Need. No Touch. Just Talk. A hands-free, multilingual voice-first AI companion designed for senior citizens in India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
